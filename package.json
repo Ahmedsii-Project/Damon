@@ -1,0 +1,43 @@
+{
+  "name": "web-pair",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A multi-functional WhatsApp bot Pairing Web and QR Scanner.",
+  "main": "index.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "pm2": "pm2 start index.js --deep-monitoring --attach --name damon-pair",
+    "stop": "pm2 stop damon-pair",
+    "restart": "pm2 restart damon-pair",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "baileysQr",
+    "MdLogin",
+    "whatsapp-bot",
+    "whatsapp-web",
+    "whatsapp",
+    "session",
+    "pair-code",
+    "express-pairing",
+    "whatsapp-api",
+    "pairing",
+    "baileys-md",
+    "baileys-bot",
+    "LinkDevice"
+  ],
+  "author": "Damon",
+  "license": "MIT",
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "latest",
+    "express": "^4.21.2",
+    "fs-extra": "^11.3.0",
+    "pino": "^9.6.0",
+    "pm2": "^5.4.3",
+    "qrcode": "^1.5.4"
+  }
+}
